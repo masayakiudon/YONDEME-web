@@ -1,6 +1,6 @@
 # YONDEME Web
 
-**[ブラウザで YONDEME を開く](https://masayakiudon.github.io/YONDEME-web/)** · Web 版 `1.8.2`
+**[ブラウザで YONDEME を開く](https://masayakiudon.github.io/YONDEME-web/)** · Web 版 `1.8.3`
 
 Markdown・TXT・JSON・CSV・TSV を読むための Web アプリです。**ファイルを開く**で端末の文書を選び、**Preview** で読むか **Source** で編集します。対応ブラウザでは、ホーム画面への追加と、初回読み込み後のオフライン利用ができます。
 
