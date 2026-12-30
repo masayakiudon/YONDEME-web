@@ -1,1 +1,1 @@
-if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/yomu-web/sw.js', { scope: '/yomu-web/' })})}
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/YONDEME-web/sw.js', { scope: '/YONDEME-web/' })})}
